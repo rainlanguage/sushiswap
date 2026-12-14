@@ -465,7 +465,7 @@ export const BASES_TO_CHECK_TRADES_AGAINST: {
       symbol: 'USDbC',
       name: 'USD Base Coin',
     }),
-    axlUSDC[ChainId.BASE],
+    // axlUSDC[ChainId.BASE],
     DAI[ChainId.BASE],
   ],
   [ChainId.SCROLL]: [
