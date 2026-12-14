@@ -443,13 +443,13 @@ export const BASES_TO_CHECK_TRADES_AGAINST: {
   ],
   [ChainId.BASE]: [
     WNATIVE[ChainId.BASE],
-    new Token({
-      chainId: ChainId.BASE,
-      address: '0x2Ae3F1Ec7F1F5012CFEab0185bfc7aa3cf0DEc22',
-      decimals: 18,
-      symbol: 'cbETH',
-      name: 'Coinbase Wrapped Staked ETH',
-    }),
+    // new Token({
+    //   chainId: ChainId.BASE,
+    //   address: '0x2Ae3F1Ec7F1F5012CFEab0185bfc7aa3cf0DEc22',
+    //   decimals: 18,
+    //   symbol: 'cbETH',
+    //   name: 'Coinbase Wrapped Staked ETH',
+    // }),
     new Token({
       chainId: ChainId.BASE,
       address: '0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf',
